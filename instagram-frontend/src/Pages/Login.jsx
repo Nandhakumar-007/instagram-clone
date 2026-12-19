@@ -31,7 +31,7 @@ function Login() {
   return (
     <div className="auth-page">
       <div className="auth-card">
-        <h1 className="auth-logo">Instagram</h1>
+        <h1 className="auth-logo">Snapnest</h1>
 
         <form className="auth-form" onSubmit={handleSubmit}>
           <input
