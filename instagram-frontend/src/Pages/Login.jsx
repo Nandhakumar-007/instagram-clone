@@ -30,6 +30,21 @@ function Login() {
 
   return (
     <div className="auth-page">
+      {/* NEW: disclaimer banner */}
+      <div
+        style={{
+          background: "#fff3cd",
+          color: "#664d03",
+          padding: "10px",
+          textAlign: "center",
+          fontSize: "14px",
+          marginBottom: "12px",
+        }}
+      >
+        Demo portfolio project, not a real social network. Do not enter real
+        passwords.
+      </div>
+
       <div className="auth-card">
         <h1 className="auth-logo">Snapnest</h1>
 
@@ -55,6 +70,11 @@ function Login() {
             {loading ? "Logging in..." : "Log In"}
           </button>
         </form>
+
+        {/* NEW: demo credentials */}
+        <p style={{ fontSize: "13px", textAlign: "center", marginTop: "12px" }}>
+          Demo login: <b>demo</b> / <b>demo123</b>
+        </p>
       </div>
 
       <div className="auth-card auth-switch">
