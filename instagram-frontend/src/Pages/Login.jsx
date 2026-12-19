@@ -71,10 +71,8 @@ function Login() {
           </button>
         </form>
 
-        {/* NEW: demo credentials */}
-        <p style={{ fontSize: "13px", textAlign: "center", marginTop: "12px" }}>
-          Demo login: <b>demo</b> / <b>demo123</b>
-        </p>
+       
+        
       </div>
 
       <div className="auth-card auth-switch">
