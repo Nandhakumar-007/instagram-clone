@@ -32,9 +32,25 @@ function Register() {
 
   return (
     <div className="auth-page">
+      {/* NEW: disclaimer banner */}
+      <div
+        style={{
+          background: "#fff3cd",
+          color: "#664d03",
+          padding: "10px",
+          textAlign: "center",
+          fontSize: "14px",
+          marginBottom: "12px",
+        }}
+      >
+        Demo portfolio project, not a real social network. Do not use real
+        passwords or personal information.
+      </div>
+
       <div className="auth-card">
         <h1 className="auth-logo">Snapnest</h1>
-        <p className="auth-subtitle">Sign up to see photos and videos from your friends.</p>
+        {/* CHANGED: removed Instagram's exact tagline */}
+        <p className="auth-subtitle">Create a demo account to try the app.</p>
 
         <form className="auth-form" onSubmit={handleSubmit}>
           <input
