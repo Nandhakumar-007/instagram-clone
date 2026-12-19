@@ -33,7 +33,7 @@ function Register() {
   return (
     <div className="auth-page">
       <div className="auth-card">
-        <h1 className="auth-logo">Instagram</h1>
+        <h1 className="auth-logo">Snapnest</h1>
         <p className="auth-subtitle">Sign up to see photos and videos from your friends.</p>
 
         <form className="auth-form" onSubmit={handleSubmit}>
