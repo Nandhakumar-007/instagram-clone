@@ -48,8 +48,8 @@ function Register() {
       </div>
 
       <div className="auth-card">
-        <h1 className="auth-logo">Snapnest</h1>
-        {/* CHANGED: removed Instagram's exact tagline */}
+        <h1 className="auth-logo">Instagram</h1>
+       
         <p className="auth-subtitle">Create a demo account to try the app.</p>
 
         <form className="auth-form" onSubmit={handleSubmit}>
